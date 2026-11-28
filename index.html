@@ -12,7 +12,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Azul Benavidez · Website fixes","url":"https://azul-beep.github.io/","image":"https://azul-beep.github.io/azul.jpg","email":"azul@skyesolutionsai.com","description":"Website fixes, redesigns and automations for small businesses in Park City and Salt Lake City, Utah.","address":{"@type":"PostalAddress","addressLocality":"Park City","addressRegion":"UT","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Park City"},{"@type":"City","name":"Salt Lake City"},{"@type":"City","name":"Heber City"},{"@type":"AdministrativeArea","name":"Summit County, Utah"}],"founder":{"@type":"Person","name":"Azul Benavidez"},"knowsLanguage":["en","es"],"sameAs":["https://www.upwork.com/freelancers/~0104dd76e63f2193c9"]}</script>
 <meta property="og:title" content="Website Fixes in Park City &amp; Salt Lake City | Azul Benavidez">
 <meta property="og:description" content="Website redesign, automations and fixes for small businesses. See the full case study for The Hive Padel Club in Salt Lake City.">
-<meta property="og:image" content="https://azul-beep.github.io/img/hive/after-home.jpg">
+<meta property="og:image" content="https://azul-beep.github.io/img/hive/live-home.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -48,7 +48,7 @@ nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}nav ul a{color:v
 .pill img{width:28px;height:28px;border-radius:50%;object-fit:cover}
 h1{font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.06;margin:0 0 20px;letter-spacing:-.035em;font-weight:800}
 h1 em{font-style:normal;color:var(--accent)}
-.hero p.sub{font-size:1.18rem;color:var(--muted);margin:0 0 30px;max-width:50ch}
+.hero p.sub{font-size:1.18rem;color:var(--muted);margin:0 0 18px;max-width:50ch}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .proof{margin-top:30px;display:flex;align-items:center;gap:14px;padding-top:24px;border-top:1px solid var(--line);max-width:520px}
 .proof .dot{flex:none;width:44px;height:44px;border-radius:12px;background:var(--hive);display:grid;place-items:center;color:var(--honey);font-weight:800}
@@ -90,9 +90,18 @@ h1 em{font-style:normal;color:var(--accent)}
 .did .ic{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--honey);color:var(--hive2);font-weight:800;margin-bottom:14px}
 .did h3{color:#fff;font-size:1.08rem;margin:0 0 8px}
 .did ul{margin:0;padding-left:18px;color:#cfe0d6;font-size:.94rem}.did li{margin-bottom:5px}
-.gallery{display:grid;grid-template-columns:1fr 1.35fr;gap:22px;align-items:start}
+.gallery{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
+.gallery .phone img{border:8px solid #0a2a1f;border-radius:30px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.gh{color:#fff;font-size:1.25rem;margin:0 0 14px}
+.igba{display:grid;grid-template-columns:1fr 1fr;gap:16px}.igba figure{margin:0}
+.igba img{display:block;width:100%;height:220px;object-fit:cover;object-position:top;border-radius:10px}
+.igba figcaption{margin-bottom:8px;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.b2,.a2{border-radius:999px;padding:3px 10px}.b2{background:rgba(255,255,255,.12);color:#fff}.a2{background:var(--honey);color:var(--hive2)}
+.gcap{font-size:.92rem;color:#cfe0d6;margin:12px 0 26px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.posts img{display:block;width:100%;height:auto;border-radius:10px}
+.offer{margin:0 0 22px;font-size:1.02rem;color:var(--ink)}.offer b{color:var(--accent)}
 .gallery figure{margin:0}.gallery img{display:block;width:100%;height:auto;border-radius:14px}
-.gallery figcaption{font-size:.9rem;color:#cfe0d6;margin-top:10px}
+.gallery figcaption{font-size:.9rem;color:#cfe0d6;margin-top:12px}
 .flow{margin-top:56px;background:var(--cream);color:var(--ink);border-radius:20px;padding:34px}
 .flow h3{margin:0 0 6px;font-size:1.3rem}.flow>p{margin:0 0 24px;color:var(--muted)}
 .steps-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:f}
@@ -170,7 +179,8 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
 @media (max-width:720px){
  nav ul{display:none}
  section{padding:64px 0}.hero{padding:44px 0 56px}
- .ba,.sites,.did,.steps,.steps-flow{grid-template-columns:1fr}
+ .ba,.sites,.did,.steps,.steps-flow,.igba{grid-template-columns:1fr}
+ .gallery .phone{max-width:280px;margin:0 auto}
  .mock .tag{right:8px}
  .photos img:first-child{margin-top:0}
  .flow,.review{padding:24px}.final{padding:40px 22px}
@@ -191,9 +201,10 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
     <span class="pill"><img src="azul.jpg" alt="" width="28" height="28">Website help in Park City &amp; Salt Lake City</span>
     <h1>Websites that <em>work</em> for Utah small businesses.</h1>
     <p class="sub">I fix what's broken, redesign what's confusing and set up the follow-up emails that bring people back, for small businesses in Park City, Salt Lake City and across Utah. WordPress, Shopify, Webflow, Wix and Squarespace.</p>
+    <p class="offer"><b>Website fixes from $20.</b> Most are done in 24 to 48 hours.</p>
     <div class="ctas">
-      <a class="btn" href="#work">See my work</a>
-      <a class="btn line" href="mailto:azul@skyesolutionsai.com?subject=Website%20project">Email me</a>
+      <a class="btn" href="mailto:azul@skyesolutionsai.com?subject=Free%20website%20review&amp;body=My%20website%3A%20">Get a free website review</a>
+      <a class="btn line" href="#work">See my work</a>
     </div>
     <div class="proof">
       <span class="dot" aria-hidden="true">H</span>
@@ -202,7 +213,7 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
   </div>
   <figure class="mock" style="margin:0">
     <div class="browser"><div class="bar"><i></i><i></i><i></i><span>thehivepadel.com</span></div>
-      <img src="img/hive/after-home.jpg" alt="The Hive Padel Club Salt Lake City website after the redesign" width="1200" height="542" fetchpriority="high"></div>
+      <img src="img/hive/live-home.jpg" alt="The Hive Padel Club Salt Lake City website after the redesign" width="1200" height="750" fetchpriority="high"></div>
     <figcaption class="tag"><b>The Hive Padel Club</b><span>Redesign, now live</span></figcaption>
   </figure>
 </div></header>
@@ -233,8 +244,8 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
       <img src="img/hive/before-home.jpg" alt="Old Hive home page: gray screen with a cluttered menu and no clear offer" width="1200" height="548" loading="lazy">
       <p>A gray first screen, menu links printed on top of each other and a "Book Now" button that was hard to read.</p></figure>
     <figure class="a"><figcaption><span>After</span></figcaption>
-      <img src="img/hive/after-home.jpg" alt="New Hive Padel Club website in Salt Lake City: clear headline for new players and a free first visit button" width="1200" height="542" loading="lazy">
-      <p>A headline for people who have never played, the free first visit up front and a clean menu on every screen size.</p></figure>
+      <img src="img/hive/live-home.jpg" alt="New Hive Padel Club website in Salt Lake City with a photo of the club and a free first visit button" width="1200" height="750" loading="lazy">
+      <p>Real photos of the club, the free first visit offered on every page and a clear menu that works on any screen.</p></figure>
   </div>
 
   <div class="did">
@@ -245,8 +256,21 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
   </div>
 
   <div class="gallery">
-    <figure><img src="img/hive/after-phones.jpg" alt="New Hive home and membership pages on two phones" width="900" height="1142" loading="lazy"><figcaption>Built for phones first, because most visitors come from Instagram.</figcaption></figure>
-    <figure><img src="img/hive/after-plans.jpg" alt="New membership table comparing four plans side by side" width="1200" height="1311" loading="lazy"><figcaption>The membership page design: plans compared side by side, with the best value marked.</figcaption></figure>
+    <figure class="phone"><img src="img/hive/live-phone.jpg" alt="The Hive website on a phone" width="420" height="861" loading="lazy"><figcaption>On a phone, where most visitors arrive from Instagram.</figcaption></figure>
+    <div>
+      <h3 class="gh">Instagram, before and after</h3>
+      <div class="igba">
+        <figure><figcaption><span class="b2">Before</span></figcaption><img src="img/hive/ig-before.jpg" alt="The Hive Instagram profile before: generic bio and highlights" width="800" height="487" loading="lazy"></figure>
+        <figure><figcaption><span class="a2">After</span></figcaption><img src="img/hive/ig-after.jpg" alt="The Hive Instagram profile after: bio with the free first visit, new highlights and branded posts" width="665" height="529" loading="lazy"></figure>
+      </div>
+      <p class="gcap">New bio that leads to the free first visit, highlights people actually use (This Week, Members, Visit us, Book) and posts with one look.</p>
+      <div class="posts">
+        <img src="img/hive/post-carousel.jpg" alt="Instagram carousel: One month of The Hive" width="600" height="750" loading="lazy">
+        <img src="img/hive/post-founders.jpg" alt="Instagram post: Founder pricing for the Plus membership" width="600" height="750" loading="lazy">
+        <img src="img/hive/post-halloween.jpg" alt="Instagram post: Halloween Padel Night event" width="600" height="750" loading="lazy">
+      </div>
+      <p class="gcap">Posts and event flyers I designed for the club.</p>
+    </div>
   </div>
 
   <div class="flow">
