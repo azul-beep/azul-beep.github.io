@@ -186,6 +186,21 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
  .flow,.review{padding:24px}.final{padding:40px 22px}
  .logo span.full{display:none}
 }
+
+/* work grid */
+.projs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.proj{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .15s,box-shadow .15s}
+.proj:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(15,27,51,.35)}
+.proj .shot{background:var(--c);padding:28px 28px 0;height:340px;overflow:hidden;display:flex;justify-content:center}
+.proj .shot img{width:72%;height:auto;align-self:flex-start;border-radius:20px 20px 0 0;border:6px solid #0d0d0f;border-bottom:0;box-shadow:0 18px 40px -10px rgba(0,0,0,.45)}
+.ptxt{padding:20px 22px 24px;display:flex;flex-direction:column;gap:4px}
+.ptxt small{font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.ptxt b{font-size:1.2rem}.ptxt span{color:var(--muted);font-size:.95rem}
+.ptxt em{font-style:normal;font-weight:600;color:var(--accent);margin-top:6px}
+.demo .imgs{grid-template-columns:1fr!important}.demo .imgs.two{grid-template-columns:1fr 1fr!important}
+.demo .imgs img{height:auto!important;object-fit:fill!important}
+@media (max-width:980px){.projs{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.projs{grid-template-columns:1fr}.proj .shot{height:380px}.proj .shot img{width:78%}}
 </style>
 </head>
 <body>
@@ -225,7 +240,21 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
   <li>English and Spanish</li>
 </ul></div></div>
 
-<section id="work" class="case"><div class="wrap">
+<section id="work"><div class="wrap">
+  <p class="kicker">Work</p>
+  <h2>Websites I've built and run</h2>
+  <p class="lead">One client site and five of my own. All live, all made and kept running by me.</p>
+  <div class="projs">
+    <a class="proj" href="#hive" style="--c:#104030"><div class="shot"><img src="img/hive/live-phone.jpg" alt="The Hive Padel Club website on a phone" width="420" height="861" loading="eager"></div><div class="ptxt"><small>Client · Webflow</small><b>The Hive Padel Club</b><span>Indoor padel club in Salt Lake City. New website, automatic follow-up emails and weekly content.</span><em>See the case study</em></div></a>
+    <a class="proj" href="https://skyesolutionsai.com" style="--c:#0b1628"><div class="shot"><img src="img/sites/skye-phone.jpg" alt="Skye Solutions AI website on a phone" width="720" height="1440" loading="lazy"></div><div class="ptxt"><small>My business · Built and run by me</small><b>Skye Solutions AI</b><span>AI receptionist and automations for local businesses, in English and Spanish.</span><em>skyesolutionsai.com ↗</em></div></a>
+    <a class="proj" href="https://cozypawsgifts.pages.dev/" style="--c:#5b8a8b"><div class="shot"><img src="img/sites/cozy-phone.jpg" alt="Cozy Paws website on a phone" width="360" height="720" loading="lazy"></div><div class="ptxt"><small>My brand · Website and blog</small><b>Cozy Paws</b><span>Pet gift brand from Salt Lake City, with gift guides, a blog and an Etsy shop.</span><em>cozypawsgifts ↗</em></div></a>
+    <a class="proj" href="https://thecruxreport.netlify.app/" style="--c:#a4441f"><div class="shot"><img src="img/sites/cruxapp-phone.jpg" alt="Crux Report climbing log app on a phone" width="360" height="720" loading="lazy"></div><div class="ptxt"><small>My project · Guides and app</small><b>Crux Report</b><span>Climbing gear guides, gyms and training plans, plus a climbing log app.</span><em>thecruxreport ↗</em></div></a>
+    <a class="proj" href="https://cozypawsgifts.pages.dev/fun/" style="--c:#4a2b3f"><div class="shot"><img src="img/sites/pawparty-phone.jpg" alt="Paw Party app on a phone" width="360" height="720" loading="lazy"></div><div class="ptxt"><small>My project · Installable app</small><b>Paw Party</b><span>Free app for pet owners, in English and Spanish. Works offline on a phone.</span><em>Open the app ↗</em></div></a>
+    <a class="proj" href="https://gethandycalcs.pages.dev/" style="--c:#0f6b4b"><div class="shot"><img src="img/sites/handy-phone.jpg" alt="Handy Calcs website on a phone" width="360" height="720" loading="lazy"></div><div class="ptxt"><small>My project · Free tools</small><b>Handy Calcs</b><span>Calculators for tips, pay, budgets and loans, in English and Spanish.</span><em>gethandycalcs ↗</em></div></a>
+  </div>
+</div></section>
+
+<section id="hive" class="case"><div class="wrap">
   <div class="case-top">
     <div>
       <p class="kicker">Featured client</p>
@@ -317,19 +346,19 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
 
 <section class="soft"><div class="wrap">
   <p class="kicker">How I fix things</p>
-  <h2>Demo fixes</h2>
-  <p class="lead">Real problems I recreated and fixed on a test WordPress site, so you can see how I work before you hire me.</p>
+  <h2>Three common fixes</h2>
+  <p class="lead">Problems small business sites run into all the time. I recreated each one on a test WordPress site and fixed it, so you can see how I work.</p>
   <div class="demos">
     <article class="demo">
-      <div class="imgs"><figure><figcaption class="b">Before</figcaption><img src="img/demo1-before.jpg" alt="WordPress critical error message" width="900" height="225" loading="lazy"></figure><figure><figcaption class="a">After</figcaption><img src="img/demo1-after.jpg" alt="Bakery home page working again" width="900" height="409" loading="lazy"></figure></div>
+      <div class="imgs"><figure><figcaption class="b">Before</figcaption><img src="img/demo1-before-crop.jpg" alt="WordPress critical error message" width="455" height="180" loading="lazy"></figure><figure><figcaption class="a">After</figcaption><img src="img/demo1-after-crop.jpg" alt="Bakery home page working again" width="510" height="230" loading="lazy"></figure></div>
       <div class="txt"><span class="demolabel">Demo on a test site</span><h3>"Critical error" after a PHP update</h3><p>An old plugin called <code>create_function()</code>, which PHP 8 removed. I rewrote that line, with no data lost and no plugin removed.</p></div>
     </article>
     <article class="demo">
-      <div class="imgs"><figure><figcaption class="b">Before</figcaption><img src="img/demo2-before.jpg" alt="Form showing a thank you message while the email failed" width="900" height="521" loading="lazy"></figure><figure><figcaption class="a">After</figcaption><img src="img/demo2-after.jpg" alt="Test inbox showing the delivered message" width="900" height="460" loading="lazy"></figure></div>
+      <div class="imgs"><figure><figcaption class="b">Before</figcaption><img src="img/demo2-before-crop.jpg" alt="Form showing a thank you message while the email failed" width="520" height="470" loading="lazy"></figure><figure><figcaption class="a">After</figcaption><img src="img/demo2-after-crop.jpg" alt="Test inbox showing the delivered message" width="665" height="460" loading="lazy"></figure></div>
       <div class="txt"><span class="demolabel">Demo on a test site</span><h3>Form says "Thanks!" but no email arrives</h3><p>The log showed an invalid sender. I set a sender on the site's domain, authenticated SMTP and an honest error if sending fails.</p></div>
     </article>
     <article class="demo">
-      <div class="imgs"><figure><figcaption class="b">Before</figcaption><img src="img/demo3-before.jpg" alt="Order boxes cut off on a phone" width="420" height="603" loading="lazy"></figure><figure><figcaption class="a">After</figcaption><img src="img/demo3-after.jpg" alt="All order boxes visible on a phone" width="420" height="603" loading="lazy"></figure></div>
+      <div class="imgs two"><figure><figcaption class="b">Before</figcaption><img src="img/demo3-before-crop.jpg" alt="Order boxes cut off on a phone" width="420" height="470" loading="lazy"></figure><figure><figcaption class="a">After</figcaption><img src="img/demo3-after-crop.jpg" alt="All order boxes visible on a phone" width="420" height="470" loading="lazy"></figure></div>
       <div class="txt"><span class="demolabel">Demo on a test site</span><h3>Order buttons cut off on phones</h3><p>The row of boxes had a fixed width of 900px. Now the boxes wrap and all three buttons show on a 390px phone.</p></div>
     </article>
   </div>
@@ -342,18 +371,6 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
       <p>You get a short list in plain words: what is costing you visitors, what to fix first and how long each fix takes.</p>
     </div>
     <img src="img/sample-review.jpg" alt="Sample website review with a score of 58 out of 100 and a list of fixes by priority" width="1100" height="809" loading="lazy">
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <p class="kicker">My own projects</p>
-  <h2>Sites I built and run</h2>
-  <p class="lead">I build and keep these running myself, so I know what breaks and how to keep a site fast.</p>
-  <div class="sites">
-    <a class="site" href="https://cozypawsgifts.pages.dev/"><div class="pics"><img class="d" src="img/sites/cozy-desktop.jpg" alt="Cozy Paws home page" width="1200" height="750" loading="lazy"><img class="m" src="img/sites/cozy-phone.jpg" alt="" width="360" height="720" loading="lazy"></div><div class="txt"><b>Cozy Paws ↗</b><span>Pet gift brand website with a blog.</span></div></a>
-    <a class="site" href="https://cozypawsgifts.pages.dev/fun/"><div class="pics"><img class="d" src="img/sites/pawparty-desktop.jpg" alt="Paw Party app home" width="1200" height="750" loading="lazy"><img class="m" src="img/sites/pawparty-phone.jpg" alt="" width="360" height="720" loading="lazy"></div><div class="txt"><b>Paw Party ↗</b><span>Installable app for pet owners, in English and Spanish.</span></div></a>
-    <a class="site" href="https://thecruxreport.netlify.app/"><div class="pics"><img class="d" src="img/sites/cruxapp-desktop.jpg" alt="Crux Report app page" width="1200" height="750" loading="lazy"><img class="m" src="img/sites/cruxapp-phone.jpg" alt="" width="360" height="720" loading="lazy"></div><div class="txt"><b>Crux Report ↗</b><span>Climbing gear guides, gyms and training plans, with a climbing log app demo.</span></div></a>
-    <a class="site" href="https://gethandycalcs.pages.dev/"><div class="pics"><img class="d" src="img/sites/handy-desktop.jpg" alt="Handy Calcs home page" width="1200" height="750" loading="lazy"><img class="m" src="img/sites/handy-phone.jpg" alt="" width="360" height="720" loading="lazy"></div><div class="txt"><b>Handy Calcs ↗</b><span>Free calculators and online tools in English and Spanish.</span></div></a>
   </div>
 </div></section>
 
