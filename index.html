@@ -201,6 +201,23 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
 .demo .imgs img{height:auto!important;object-fit:fill!important}
 @media (max-width:980px){.projs{grid-template-columns:1fr 1fr}}
 @media (max-width:720px){.projs{grid-template-columns:1fr}.proj .shot{height:380px}.proj .shot img{width:78%}}
+
+/* hive results + how */
+.results{margin:40px 0 8px}
+.rk{margin:0 0 14px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--honey)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stats div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:22px}
+.stats b{display:block;font-size:2.6rem;line-height:1;letter-spacing:-.02em;color:var(--honey);margin-bottom:10px;font-variant-numeric:tabular-nums}
+.stats span{color:#cfe0d6;font-size:.93rem;line-height:1.45;display:block}
+.how{margin:56px 0 0}
+.howg{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
+.howg article{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:24px}
+.howg .ic{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--honey);color:var(--hive2);font-weight:800;margin-bottom:14px}
+.howg h4{color:#fff;font-size:1.15rem;margin:0}
+.howg small{display:block;color:var(--honey);font-size:.82rem;font-weight:600;margin:2px 0 12px}
+.howg p{color:#cfe0d6;font-size:.96rem;margin:0 0 10px}.howg p:last-child{margin:0}
+@media (max-width:980px){.stats{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.howg{grid-template-columns:1fr}.stats{gap:12px}.stats div{padding:18px}.stats b{font-size:2.2rem}}
 </style>
 </head>
 <body>
@@ -273,6 +290,17 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
     <figcaption style="margin-top:14px;color:var(--muted);font-size:.95rem"><b style="color:var(--ink)">Hollye S.</b>, The Hive Padel Club &middot; <a href="https://nextdoor.com/p/LJ4qMmSht6Gd">Recommendation on Nextdoor &#8599;</a></figcaption>
   </figure>
 
+
+  <div class="results">
+    <p class="rk">Results so far</p>
+    <div class="stats">
+      <div><b>15</b><span>first visits in November that came from the site and the emails</span></div>
+      <div><b>1</b><span>new member from the same channels, in the same month</span></div>
+      <div><b>4,867</b><span>emails sent in 15 blasts, Nov 4 to Dec 7</span></div>
+      <div><b>2.6%</b><span>average click rate. Opens average 51%, but Apple Mail inflates opens, so I go by clicks</span></div>
+    </div>
+  </div>
+
   <div class="ba">
     <figure class="b"><figcaption><span>Before</span></figcaption>
       <img src="img/hive/before-home.jpg" alt="Old Hive home page: gray screen with a cluttered menu and no clear offer" width="1200" height="548" loading="lazy">
@@ -313,7 +341,27 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
       <img src="img/hive/mails-before-after.png" alt="The club's weekly email: a plain text version next to the designed version with brand colors, a real photo and big buttons" width="1080" height="1350" loading="lazy">
       <img src="img/hive/mails-how.png" alt="How the Black Friday email is built: brand colors, real photo, short headline, price cards, big buttons and each player's name" width="1080" height="1350" loading="lazy">
     </div>
-    <p class="gcap">The weekly email and the Black Friday email I design and send for the club. The plain version on the left is a mock for comparison. Best send so far: 45% opened, 100% delivered, 0 bounces.</p>
+    <p class="gcap">The weekly email and the Black Friday email I design and send for the club. The plain version on the left is a mock for comparison.</p>
+  </div>
+
+
+  <div class="how">
+    <h3 class="gh">How it's built</h3>
+    <p class="gcap" style="margin-top:0">All of it brings in new players, follows up without anyone at the club doing it by hand, and gets measured.</p>
+    <div class="howg">
+      <article><span class="ic" aria-hidden="true">1</span><h4>The website</h4><small>Webflow</small>
+        <p>The club already had a Webflow site. I redesigned it and keep it in the club's own accounts, so it stays theirs.</p>
+        <p>I added a free first visit page with a form, booking buttons that stay on screen, gift cards, offers and a club video on the About page. Every button leads to booking in the club's app.</p></article>
+      <article><span class="ic" aria-hidden="true">2</span><h4>Emails that send themselves</h4><small>GoHighLevel CRM</small>
+        <p>Players from the booking app live in the CRM. After a first visit they get a "how was it?", a Google review request and two free weeks of the Premier pass.</p>
+        <p>During and at the end of that pass comes a reason to become a member. There's also one email for players who haven't come in 30 days and one for members who cancel. Once someone joins, these stop.</p></article>
+      <article><span class="ic" aria-hidden="true">3</span><h4>The Monday email</h4><small>Weekly blast + SMS</small>
+        <p>Every week I put together what's on at the club: events, clinics, tournaments and offers, each with its own sign-up button. The owner approves it first.</p>
+        <p>It goes out early Monday. Players who said yes to texts get a short SMS, and there's a ready message for the club's WhatsApp group. The most active players open 76 to 85% of these and click 4 to 7%.</p></article>
+      <article><span class="ic" aria-hidden="true">4</span><h4>Staying out of spam</h4><small>Deliverability</small>
+        <p>The emails go out from the club's own sending domain, with SPF, DKIM and DMARC set up.</p>
+        <p>We started with small sends to warm it up, then moved to batches of 100 an hour, with the most active players written to separately. Every email has an unsubscribe link.</p></article>
+    </div>
   </div>
 
   <div class="flow">
