@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0e192b">
+<meta name="theme-color" content="#08090b">
 <script>document.documentElement.classList.add("js")</script>
 <title>Website Fixes in Park City &amp; Salt Lake City | Azul Benavidez</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%231d63d8%22/%3E%3Ctext x=%2232%22 y=%2244%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2236%22 fill=%22white%22 text-anchor=%22middle%22%3EA%3C/text%3E%3C/svg%3E">
@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://azul-beep.github.io/img/hive/live-home.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Inter:wght@400;600;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;600;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fff;--soft:#f4f6fa;--ink:#0f1b33;--muted:#4f5a73;--accent:#1d63d8;--accent-d:#164fb0;--ok:#0f7a55;--line:#e3e7ef;--hive:#104030;--hive2:#0c3326;--honey:#ecb100;--cream:#fff9e8;--r:16px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -228,28 +228,29 @@ footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
 
 html,body{overflow-x:clip}
 /* ===== v9 "más onda" (Azu 20/12): noche de Skye, tarjetas flotando, tipeo, cintas que corren ===== */
-:root{--bg:#fff;--soft:#f3f4f6;--ink:#111a2b;--muted:#4b5566;--accent:#2b6a92;--accent-d:#1f4f6e;--line:#e4e7ec;--navy:#0e192b;--navy-deep:#0a1220;--navy2:#16233a;--navy3:#1c2b45;--sky:#7dd3f5;--copper:#d99256;--copper-l:#9a5826}
-body{font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
-h1,h2,h3,.ptxt b,.gh,.final h2{font-family:"Chakra Petch","IBM Plex Sans",sans-serif;letter-spacing:-.01em}
+:root{--bg:#fff;--soft:#f4f1ea;--ink:#111a2b;--muted:#4b5566;--accent:#2b6a92;--accent-d:#1f4f6e;--line:#e4e7ec;--navy:#08090b;--navy-deep:#050607;--navy2:#131519;--navy3:#1b1e23;--sky:#7dd3f5;--copper:#ff6b4a;--copper-l:#c2412a;--cream:#f4f1ea}
+body{font-family:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+h1,h2,h3,.ptxt b,.gh,.final h2{font-family:"Inter Tight",sans-serif;letter-spacing:-.025em}
+.ser{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--sky);text-decoration:underline;text-decoration-color:var(--copper);text-decoration-thickness:.06em;text-underline-offset:.12em;letter-spacing:0}
 h2{font-weight:700;line-height:1.05;font-size:clamp(2rem,4.4vw,3.3rem)}
 .kicker{display:none}
 .btn{background:var(--sky);color:var(--navy);border-radius:8px;font-weight:600;transition:background-color .15s,transform .15s}
 .btn:hover{background:#a6e2fa;transform:translateY(-2px)}
 .btn.line{background:transparent;color:var(--ink);border:1.5px solid #c9d0db}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.mono{font-family:"Inter Tight",sans-serif}
 
 /* nav oscuro */
-nav{background:rgba(14,25,43,.88);border-bottom:0}
+nav{background:rgba(8,9,11,.88);border-bottom:0}
 .logo{color:#fff}nav ul a{color:#c3cede}nav ul a:hover{color:#fff}
 
 /* hero */
-.hero2{position:relative;background:var(--navy);color:#fff;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:grid;place-items:center;overflow:hidden;padding:72px 0 88px;--mx:0;--my:0}
+.hero2{position:relative;background:radial-gradient(900px 500px at 50% 0%,#14202b 0%,rgba(8,9,11,0) 70%),var(--navy);color:#fff;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:grid;place-items:center;overflow:hidden;padding:72px 0 88px;--mx:0;--my:0}
 .hcopy{position:relative;z-index:2;text-align:center;max-width:680px}
-.hero2 .pill{background:var(--navy2);border:0;color:#dfe7f2}
-.hero2 h1{font-family:"Chakra Petch",sans-serif;font-weight:700;font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:1;letter-spacing:-.02em;margin:0 0 22px;color:#fff}
-.type{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--sky);margin:0 0 22px;min-height:1.6em}
-.type .caret{display:inline-block;width:.6em;height:1.1em;background:var(--sky);vertical-align:-.18em;margin-left:2px;animation:blink 1s steps(1) infinite}
+.hero2 .pill{background:var(--navy2);border:0;color:#dfe7f2}.hero2 .pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--copper);margin-left:6px}
+.hero2 h1{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:1;letter-spacing:-.02em;margin:0 0 22px;color:#fff}
+.type{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(1.3rem,2.4vw,1.7rem);color:#fff;margin:0 0 22px;min-height:1.6em}
+.type .ser{text-decoration:none}.type .caret{display:inline-block;width:2px;height:1.1em;background:var(--copper);vertical-align:-.18em;margin-left:2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .hero2 .sub{color:#c3cede;font-size:1.1rem;max-width:56ch;margin:0 auto 14px}
 .hero2 .offer{color:#fff;margin:0 0 26px}.hero2 .offer b{color:var(--copper)}
@@ -265,14 +266,14 @@ nav{background:rgba(14,25,43,.88);border-bottom:0}
 .fc.ph img{border:5px solid #05080f;border-radius:22px}
 @keyframes bob{to{translate:0 -16px}}
 @keyframes flyin{from{opacity:0;scale:.55}to{opacity:1;scale:1}}
-.f1{--w:150px;left:3%;top:8%;--r:-8deg;--d:-22px;--t:6s}
-.f2{--w:170px;left:4%;top:56%;--r:5deg;--d:16px;--t:8s;--in:.12s}
-.f3{--w:118px;left:16%;top:25%;--r:9deg;--d:-12px;--t:7s;--in:.24s}
-.f4{--w:135px;left:15.5%;top:70%;--r:-4deg;--d:26px;--t:9s;--in:.36s}
-.f5{--w:150px;right:3%;top:7%;--r:7deg;--d:20px;--t:7.5s;--in:.06s}
-.f6{--w:170px;right:4%;top:54%;--r:-6deg;--d:-18px;--t:6.5s;--in:.18s}
-.f7{--w:118px;right:16%;top:27%;--r:-10deg;--d:14px;--t:8.5s;--in:.3s}
-.f8{--w:120px;right:15.5%;top:69%;--r:4deg;--d:-24px;--t:7s;--in:.42s}
+.f1{--w:150px;left:3%;top:8%;--r:0deg;--d:-22px;--t:6s}
+.f2{--w:170px;left:4%;top:56%;--r:0deg;--d:16px;--t:8s;--in:.12s}
+.f3{--w:118px;left:16%;top:25%;--r:0deg;--d:-12px;--t:7s;--in:.24s}
+.f4{--w:135px;left:15.5%;top:70%;--r:0deg;--d:26px;--t:9s;--in:.36s}
+.f5{--w:150px;right:3%;top:7%;--r:0deg;--d:20px;--t:7.5s;--in:.06s}
+.f6{--w:170px;right:4%;top:54%;--r:0deg;--d:-18px;--t:6.5s;--in:.18s}
+.f7{--w:118px;right:16%;top:27%;--r:0deg;--d:14px;--t:8.5s;--in:.3s}
+.f8{--w:120px;right:15.5%;top:69%;--r:0deg;--d:-24px;--t:7s;--in:.42s}
 
 /* cintas que corren */
 .band{background:var(--navy-deep);padding:26px 0 30px;overflow:hidden}
@@ -280,40 +281,40 @@ nav{background:rgba(14,25,43,.88);border-bottom:0}
 .band:hover .track{animation-play-state:paused}
 .track a{display:block;width:340px;text-decoration:none;color:#dfe7f2;flex:none}
 .track img{display:block;width:100%;height:212px;object-fit:cover;object-position:top;border-radius:10px}
-.track span{display:block;margin-top:10px;font-family:"IBM Plex Mono",monospace;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track span{display:block;margin-top:10px;font-family:"Inter Tight",sans-serif;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .track span b{color:#fff;font-weight:600}
 @keyframes slide{to{transform:translateX(-50%)}}
-.ticker{background:var(--sky);color:var(--navy);overflow:hidden;transform:rotate(-1.2deg);margin:-6px -20px 0;position:relative;z-index:3}
-.ticker ul{display:flex;width:max-content;gap:0;list-style:none;margin:0;padding:14px 0;animation:slide 30s linear infinite reverse;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:1rem}
+.ticker{background:var(--sky);color:var(--navy);overflow:hidden;margin:0;position:relative;z-index:3}
+.ticker ul{display:flex;width:max-content;gap:0;list-style:none;margin:0;padding:14px 0;animation:slide 30s linear infinite reverse;font-family:"Inter Tight",sans-serif;font-weight:500;font-size:1rem}
 .ticker li{white-space:nowrap;padding:0 22px}.ticker li:after{content:"✦";margin-left:44px;color:var(--navy)}
 
 /* trabajos: tarjetas sueltas que se enderezan */
 #work{background:var(--soft)}
 .proj{border:0;border-radius:18px;box-shadow:0 18px 40px -28px rgba(17,26,43,.45);transform:rotate(var(--tilt,0deg));transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
-.projs .proj:nth-child(3n+1){--tilt:-1.6deg}.projs .proj:nth-child(3n+2){--tilt:1.2deg}.projs .proj:nth-child(3n){--tilt:-.8deg}
-.proj:hover{transform:rotate(0) translateY(-8px) scale(1.02);box-shadow:0 34px 60px -30px rgba(17,26,43,.6)}
+.projs .proj:nth-child(3n+1){--tilt:0deg}.projs .proj:nth-child(3n+2){--tilt:0deg}.projs .proj:nth-child(3n){--tilt:0deg}
+.proj:hover{transform:translateY(-8px);box-shadow:0 34px 60px -30px rgba(17,26,43,.6)}
 .proj .shot img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .proj:hover .shot img{transform:translateY(-14px)}
-.ptxt small{font-family:"IBM Plex Mono",monospace;text-transform:none;letter-spacing:0;font-weight:500}
+.ptxt small{font-family:"Inter Tight",sans-serif;text-transform:none;letter-spacing:0;font-weight:500}
 .ptxt em{color:var(--accent)}
 
 /* sello en la reseña */
 .testimonial{position:relative}.testimonial blockquote{padding-right:70px}@media (max-width:880px){.testimonial blockquote{padding-right:0}}
-.sello{position:absolute;right:-22px;top:-58px;width:112px;height:112px;animation:spin 22s linear infinite}
+.sello{position:absolute;right:-22px;top:-58px;width:112px;height:112px;}
 .sello path{fill:var(--copper)}
-.sello text{font-family:"Chakra Petch",sans-serif;font-weight:700;font-size:15px;fill:#2a1608}
+.sello text{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:15px;fill:#08090b}
 @keyframes spin{to{rotate:360deg}}
 
 /* servicios: tarjetas en abanico sobre la noche */
 #services{background:var(--navy);color:#fff}
 #services h2{color:#fff}#services .lead,#services .also{color:#c3cede}
 #services .card{background:var(--navy2);border:0;border-radius:16px;color:#fff;transform:rotate(var(--tilt,0deg));transition:transform .35s cubic-bezier(.2,.7,.2,1),background-color .25s}
-#services .card:nth-child(odd){--tilt:-1deg}#services .card:nth-child(even){--tilt:1deg}
+#services .card:nth-child(odd){--tilt:0deg}#services .card:nth-child(even){--tilt:0deg}
 #services .card:hover{transform:rotate(0) translateY(-6px);background:var(--navy3)}
 #services .card p,#services .inc{color:#c3cede}
-#services .tag2{background:rgba(125,211,245,.14);color:var(--sky);font-family:"IBM Plex Mono",monospace}
+#services .tag2{background:rgba(125,211,245,.14);color:var(--sky);font-family:"Inter Tight",sans-serif}
 #services .price{border-top:1px dashed rgba(255,255,255,.18);color:#9fb0c6}
-#services .price strong{color:var(--sky);font-family:"Chakra Petch",sans-serif;font-size:1.6rem}
+#services .price strong{color:var(--sky);font-family:"Inter Tight",sans-serif;font-size:1.6rem}
 #services .card.big{background:var(--sky);color:var(--navy)}
 #services .card.big p,#services .card.big .inc{color:#1d2c44}
 #services .card.big .tag2{background:rgba(14,25,43,.12);color:var(--navy)}
@@ -321,17 +322,17 @@ nav{background:rgba(14,25,43,.88);border-bottom:0}
 
 /* demos y pasos */
 .demo,.step,.review,details{border:0;box-shadow:0 14px 34px -26px rgba(17,26,43,.4)}
-.demo{border-radius:18px;transition:transform .3s}.demo:hover{transform:translateY(-6px) rotate(-.6deg)}
-.step:before{background:none;color:var(--copper-l);font-family:"Chakra Petch",sans-serif;font-size:2.6rem;width:auto;height:auto;display:block;place-items:initial;margin-bottom:6px;content:counter(s,decimal-leading-zero)}
-.photos img{transition:transform .4s}.photos img:first-child{transform:rotate(-3deg)}.photos img:last-child{transform:rotate(2.5deg)}
-.photos img:hover{transform:rotate(0) scale(1.03)}
+.demo{border-radius:18px;transition:transform .3s}.demo:hover{transform:translateY(-6px)}
+.step:before{background:none;color:var(--copper-l);font-family:"Inter Tight",sans-serif;font-size:2.6rem;width:auto;height:auto;display:block;place-items:initial;margin-bottom:6px;content:counter(s,decimal-leading-zero)}
+.photos img{transition:transform .4s}
 
 /* cierre: Let's talk gigante */
 #contact{background:var(--navy);padding-bottom:40px}
 .final{background:none;padding:24px 0 40px}
-.huge{display:block;font-family:"Chakra Petch",sans-serif;font-weight:700;font-size:clamp(4.2rem,17vw,13rem);line-height:.9;letter-spacing:-.03em;color:var(--sky);margin:0 0 26px;white-space:nowrap}
+.huge{display:block;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(4.2rem,17vw,13rem);line-height:.9;letter-spacing:-.03em;color:var(--sky);margin:0 0 26px;white-space:nowrap}
+.huge{color:#fff}.huge .it{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--sky);padding-right:.02em}
 .huge span{display:inline-block;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
-.huge span:hover{transform:translateY(-12px) rotate(-6deg);color:var(--copper)}
+.huge span:hover{transform:translateY(-12px);color:var(--copper)}
 .final .btn.line{color:#fff;border-color:rgba(255,255,255,.35)}
 footer{background:var(--navy-deep);color:#9fb0c6}footer a{color:var(--sky)}
 
@@ -340,7 +341,7 @@ footer{background:var(--navy-deep);color:#9fb0c6}footer a{color:var(--sky)}
 .js .rv.in{opacity:1;transform:none}
 .js .proj.rv.in{transform:rotate(var(--tilt,0deg))}
 .js #services .card.rv.in{transform:rotate(var(--tilt,0deg))}
-.js .proj.rv.in:hover{transform:rotate(0) translateY(-8px) scale(1.02)}
+.js .proj.rv.in:hover{transform:translateY(-8px)}
 .js #services .card.rv.in:hover{transform:rotate(0) translateY(-6px)}
 
 @media (max-width:1280px){.f3,.f7,.f4,.f8{display:none}.f1,.f5{--w:130px}.f2,.f6{--w:140px}}
@@ -349,7 +350,7 @@ footer{background:var(--navy-deep);color:#9fb0c6}footer a{color:var(--sky)}
  .float{position:relative;height:250px;display:flex;justify-content:center;align-items:center}
  .fc{position:relative;inset:auto;left:auto;right:auto;top:auto;margin:0 -16px}
  .f3,.f4,.f7,.f8{display:none}
- .f1{--w:112px;--r:-9deg}.f2{--w:120px;--r:4deg;top:18px}.f5{--w:112px;--r:8deg}.f6{--w:120px;--r:-5deg;top:14px}
+ .f1{--w:112px;--r:0deg}.f2{--w:120px;--r:0deg;top:18px}.f5{--w:112px;--r:0deg}.f6{--w:120px;--r:0deg;top:14px}
  .hcopy{text-align:left}.hero2 .sub{margin-left:0}.hero2 .ctas{justify-content:flex-start}.hero2 .proof{justify-content:flex-start;margin-left:0}
  .track a{width:250px}.track img{height:156px}
  .projs .proj,#services .card{--tilt:0deg!important}
@@ -387,8 +388,8 @@ footer{background:var(--navy-deep);color:#9fb0c6}footer a{color:var(--sky)}
   </div>
   <div class="wrap hcopy">
     <span class="pill"><img src="azul.jpg" alt="" width="28" height="28">Website help in Park City &amp; Salt Lake City</span>
-    <h1>Websites that work for Utah small businesses.</h1>
-    <p class="type" aria-hidden="true">&gt; I fix <span id="tw">WordPress</span><i class="caret"></i></p>
+    <h1>Websites that <span class="ser">work</span> for Utah small businesses.</h1>
+    <p class="type" aria-hidden="true">I fix <span class="ser" id="tw">WordPress</span><i class="caret"></i></p>
     <p class="sub">I fix what's broken, redesign what's confusing and set up the follow-up emails that bring people back, for small businesses in Park City, Salt Lake City and across Utah. WordPress, Shopify, Webflow, Wix and Squarespace.</p>
     <p class="offer"><b>Website fixes from $20.</b> Most are done in 24 to 48 hours.</p>
     <div class="ctas">
@@ -611,7 +612,7 @@ footer{background:var(--navy-deep);color:#9fb0c6}footer a{color:var(--sky)}
 
 <section id="contact"><div class="wrap">
   <div class="final">
-    <span class="huge" aria-hidden="true"><span>L</span><span>e</span><span>t</span><span>'</span><span>s</span> <span>t</span><span>a</span><span>l</span><span>k</span></span>
+    <span class="huge" aria-hidden="true"><span>L</span><span>e</span><span>t</span><span>'</span><span>s</span> <span class="it">t</span><span class="it">a</span><span class="it">l</span><span class="it">k</span></span>
     <h2>Tell me what's broken</h2>
     <p>Send your site link and what's going wrong. I reply within 24 hours (Mountain Time) with what I can fix and a fixed price.</p>
     <div class="ctas" style="justify-content:center">
